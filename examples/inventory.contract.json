@@ -1,0 +1,10 @@
+{
+  "allow_extra": false,
+  "columns": {
+    "sku": {"required": true, "unique": true},
+    "quantity": {"type": "integer", "required": true},
+    "price": {"type": "decimal", "required": true},
+    "updated": {"type": "date", "required": true},
+    "status": {"enum": ["active", "archived"], "required": true}
+  }
+}

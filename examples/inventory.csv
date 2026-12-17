@@ -1,0 +1,3 @@
+sku,quantity,price,updated,status
+A100,12,19.99,2026-01-01,active
+B200,0,45.50,2026-01-02,archived
